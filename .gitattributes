@@ -1,0 +1,10 @@
+# Normalize text files
+* text=auto eol=lf
+
+# Windows command scripts
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.ttf binary
+*.zip binary

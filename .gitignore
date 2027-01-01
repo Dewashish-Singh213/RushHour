@@ -1,0 +1,51 @@
+# Maven build output
+/target/
+
+# Local databases and application data
+/data/
+*.mv.db
+*.trace.db
+
+# Distribution binaries
+/dist/
+*.jar
+*.exe
+*.dll
+*.class
+
+# Frontend dependencies
+/web/node_modules/
+
+# Load testing results
+/load/results/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
+*.local
+
+# Application logs
+*.log
+
+# IDE-generated files
+.idea/
+.classpath
+.project
+.settings/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local archives
+*.zip
+/workshop/
+/.release/
